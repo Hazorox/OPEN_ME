@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Noto+Serif+JP:wght@200..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+header{
+    text-align: center;
+}
+p{
+    color:#9999997c;
+    line-height:1.5rem;
+}
+*{
+    padding:0px;
+    margin:0px;
+    font-family: Comfortaa;
+}
+#bg{
+    position: absolute;
+    z-index: -1;
+    width:100vw;
+    height:100vh;
+}
